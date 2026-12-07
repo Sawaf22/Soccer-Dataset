@@ -90,4 +90,3 @@ Some ideas that could make this analysis better:
 
 ---
 
-**Author:** [Sawaf22](https://github.com/Sawaf22)
